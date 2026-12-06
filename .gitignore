@@ -1,0 +1,33 @@
+
+# Frontend dependencies
+node_modules/
+
+# Frontend build output
+dist/
+
+# Java and Maven build output
+target/
+*.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+
+# HTML learning exercises
+/html-practice/
